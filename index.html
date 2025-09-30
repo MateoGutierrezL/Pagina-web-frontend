@@ -16,18 +16,18 @@
   <div include-html="components/footer.html"></div>
 
   <!-- Scripts -->
-  <script src="js/include.js"></script>
-  <script src="js/formatInputs.js"></script>
+  <script src="../Pagina-web-backend/js/include.js"></script>
+  <script src="../Pagina-web-backend/js/formatInputs.js"></script>
   <script>
     // Esperar a que include.js termine antes de cargar simulador.js
     document.addEventListener("DOMContentLoaded", () => {
       setTimeout(() => {
         const script = document.createElement("script");
-        script.src = "js/simulador.js";
+        script.src = "../Pagina-web-backend/js/simulador.js";
         document.body.appendChild(script);
       }, 300);
     });
   </script>
-  <script src="js/main.js"></script>
+  <script src="../Pagina-web-backend/js/main.js"></script>
 </body>
 </html>
